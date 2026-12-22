@@ -1,0 +1,3 @@
+opencv-python==4.13.0.92
+Pillow==12.2.0
+pygrabber==0.2
